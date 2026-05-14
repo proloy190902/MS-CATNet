@@ -241,23 +241,10 @@ cam = gradcam.generate(image, class_idx=predicted_class)
 
 ## 📜 Citation
 
-```bibtex
-@article{mondal2025mscatnet,
-  title     = {MS-CATNet: A Multi-Scale Cross-Attention Transformer Network for 
-               Accurate, Uncertainty-Aware, and Explainable Brain Tumor 
-               Classification from MRI},
-  author    = {Mondal, Proloy Kumar and Mozumder, Md Ariful Islam and Kim, Hee Cheol},
-  journal   = {Preprint submitted to Elsevier},
-  year      = {2025},
-  institution = {Institute of Digital Anti-Aging Healthcare, Inje University}
-}
-```
-
----
 
 ## 📄 License
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+
 
 ---
 
