@@ -1,0 +1,34 @@
+# MS-CATNet configuration for DS-3 (Extended Brain Tumor MRI Dataset)
+# 4-class: glioma | meningioma | notumor | pituitary
+
+model:
+  num_classes: 4
+  embed_dim: 512
+  patch_size: 2
+  nhead: 8
+  ff_dim: 1024
+  dropout_p: 0.3
+  mc_samples: 10
+
+data:
+  data_dir: "data/DS3"
+  img_size: 224
+  batch_size: 16
+  val_split: 0.10
+  test_split: 0.20
+  num_workers: 4
+
+training:
+  epochs: 50
+  patience: 10
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  label_smoothing: 0.1
+  grad_clip: 1.0
+  scheduler: cosine_warm_restarts
+  T0: 10
+  T_mult: 2
+
+checkpoint:
+  save_dir: "checkpoints"
+  name: "best_mscatnet_ds3.pth"
