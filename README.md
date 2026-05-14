@@ -4,7 +4,6 @@
 
 > Proloy Kumar Mondal, Md Ariful Islam Mozumder, Hee Cheol Kim  
 > Institute of Digital Anti-Aging Healthcare, Inje University, Republic of Korea  
-> *Preprint submitted to Elsevier*
 
 ---
 
